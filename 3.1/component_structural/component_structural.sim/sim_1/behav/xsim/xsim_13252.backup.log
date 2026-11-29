@@ -1,0 +1,45 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:18:29 2026
+# Process ID: 13252
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl}
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl
+# xsim {tb_mux_8x1_1bit_behav} -autoloadwcfg -tclbatch {debug_all.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source debug_all.tcl
+## run 200 ns
+## puts "y0 = [get_value /tb_mux_8x1_1bit/uut_2x1/y0]"
+y0 = 1
+## puts "y1 = [get_value /tb_mux_8x1_1bit/uut_2x1/y1]"
+y1 = 1
+## puts "y2 = [get_value /tb_mux_8x1_1bit/uut_2x1/y2]"
+y2 = 0
+## puts "y3 = [get_value /tb_mux_8x1_1bit/uut_2x1/y3]"
+y3 = 0
+## puts "y4 = [get_value /tb_mux_8x1_1bit/uut_2x1/y4]"
+y4 = 1
+## puts "y5 = [get_value /tb_mux_8x1_1bit/uut_2x1/y5]"
+y5 = 0
+## puts "mux_2x1_6.a0 = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/a0]"
+mux_2x1_6.a0 = 1
+## puts "mux_2x1_6.a1 = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/a1]"
+mux_2x1_6.a1 = 0
+## puts "mux_2x1_6.sel = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/sel]"
+mux_2x1_6.sel = 1
+## puts "mux_2x1_6.y = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/y]"
+mux_2x1_6.y = U
+## puts "uut_4x1.y0 = [get_value /tb_mux_8x1_1bit/uut_4x1/y0]"
+uut_4x1.y0 = 1
+## puts "uut_4x1.y1 = [get_value /tb_mux_8x1_1bit/uut_4x1/y1]"
+uut_4x1.y1 = 0
+## puts "uut_4x1.y = [get_value /tb_mux_8x1_1bit/uut_4x1/y]"
+uut_4x1.y = U
+## exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 11:18:36 2026...

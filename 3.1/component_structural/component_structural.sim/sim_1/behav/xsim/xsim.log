@@ -1,0 +1,39 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:24:30 2026
+# Process ID: 10780
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_mux_8x1_8bit_behav/xsim_script.tcl}
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_mux_8x1_8bit_behav/xsim_script.tcl
+# xsim {tb_mux_8x1_8bit_behav} -autoloadwcfg -tclbatch {trace_8bit.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source trace_8bit.tcl
+## for {set t 0} {$t <= 200} {incr t 20} {
+##     run 20 ns
+##     set cur_time [current_time]
+##     set sel_val [get_value -radix bin sel]
+##     set y4 [get_value -radix hex y_by_4x1]
+##     set y2 [get_value -radix hex y_by_2x1]
+##     puts "Time $cur_time: sel=$sel_val, y_by_4x1=$y4, y_by_2x1=$y2"
+## }
+Time 20 ns: sel=001, y_by_4x1=22, y_by_2x1=22
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 234.535 ; gain = 0.000
+Time 40 ns: sel=010, y_by_4x1=33, y_by_2x1=33
+Time 60 ns: sel=011, y_by_4x1=44, y_by_2x1=44
+Time 80 ns: sel=100, y_by_4x1=55, y_by_2x1=55
+Time 100 ns: sel=101, y_by_4x1=66, y_by_2x1=66
+Time 120 ns: sel=110, y_by_4x1=77, y_by_2x1=77
+Time 140 ns: sel=111, y_by_4x1=88, y_by_2x1=88
+Time 160 ns: sel=011, y_by_4x1=ee, y_by_2x1=ee
+Time 180 ns: sel=011, y_by_4x1=ee, y_by_2x1=ee
+Time 200 ns: sel=011, y_by_4x1=ee, y_by_2x1=ee
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 234.535 ; gain = 0.000
+Time 220 ns: sel=011, y_by_4x1=ee, y_by_2x1=ee
+## exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 11:25:16 2026...

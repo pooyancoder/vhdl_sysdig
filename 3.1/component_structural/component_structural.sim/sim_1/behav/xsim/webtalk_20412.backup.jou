@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:09:08 2026
+# Process ID: 20412
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.dir/tb_mux_8x1_8bit_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source D:/NIT/TERM -notrace

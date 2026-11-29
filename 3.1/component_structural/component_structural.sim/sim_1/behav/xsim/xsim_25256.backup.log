@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:22:54 2026
+# Process ID: 25256
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl}
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl
+# xsim {tb_mux_8x1_1bit_behav} -autoloadwcfg -tclbatch {trace_sim.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source trace_sim.tcl
+## for {set t 0} {$t <= 200} {incr t 20} {
+##     run 20 ns
+##     set cur_time [current_time]
+##     set sel_val [get_value sel]
+##     set y2 [get_value y_by_2x1]
+##     set y4 [get_value y_by_4x1]
+##     puts "Time $cur_time: sel=$sel_val, y_by_2x1=$y2, y_by_4x1=$y4"
+## }
+Time 20 ns: sel=1, y_by_2x1=0, y_by_4x1=0
+Time 40 ns: sel=2, y_by_2x1=1, y_by_4x1=1
+Time 60 ns: sel=3, y_by_2x1=0, y_by_4x1=0
+Time 80 ns: sel=4, y_by_2x1=1, y_by_4x1=1
+Time 100 ns: sel=5, y_by_2x1=1, y_by_4x1=1
+Time 120 ns: sel=6, y_by_2x1=0, y_by_4x1=0
+Time 140 ns: sel=7, y_by_2x1=1, y_by_4x1=1
+Time 160 ns: sel=0, y_by_2x1=0, y_by_4x1=0
+Time 180 ns: sel=3, y_by_2x1=1, y_by_4x1=1
+Time 200 ns: sel=5, y_by_2x1=0, y_by_4x1=0
+Time 220 ns: sel=7, y_by_2x1=0, y_by_4x1=0
+## exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 11:22:58 2026...

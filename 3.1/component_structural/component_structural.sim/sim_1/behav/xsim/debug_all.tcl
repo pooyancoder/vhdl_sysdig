@@ -1,0 +1,15 @@
+run 200 ns
+puts "y0 = [get_value /tb_mux_8x1_1bit/uut_2x1/y0]"
+puts "y1 = [get_value /tb_mux_8x1_1bit/uut_2x1/y1]"
+puts "y2 = [get_value /tb_mux_8x1_1bit/uut_2x1/y2]"
+puts "y3 = [get_value /tb_mux_8x1_1bit/uut_2x1/y3]"
+puts "y4 = [get_value /tb_mux_8x1_1bit/uut_2x1/y4]"
+puts "y5 = [get_value /tb_mux_8x1_1bit/uut_2x1/y5]"
+puts "mux_2x1_6.a0 = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/a0]"
+puts "mux_2x1_6.a1 = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/a1]"
+puts "mux_2x1_6.sel = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/sel]"
+puts "mux_2x1_6.y = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_6/y]"
+puts "uut_4x1.y0 = [get_value /tb_mux_8x1_1bit/uut_4x1/y0]"
+puts "uut_4x1.y1 = [get_value /tb_mux_8x1_1bit/uut_4x1/y1]"
+puts "uut_4x1.y = [get_value /tb_mux_8x1_1bit/uut_4x1/y]"
+exit

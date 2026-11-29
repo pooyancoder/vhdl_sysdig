@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:19:37 2026
+# Process ID: 25448
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl}
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl
+# xsim {tb_mux_8x1_1bit_behav} -autoloadwcfg -tclbatch {drivers.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source drivers.tcl
+## run 200 ns
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 222.020 ; gain = 0.000
+## puts "--- DRIVERS FOR uut_2x1/y ---"
+--- DRIVERS FOR uut_2x1/y ---
+## puts [describe /tb_mux_8x1_1bit/uut_2x1/y]
+    Port(OUT): {y}
+    Path: {/tb_mux_8x1_1bit/uut_2x1/y}
+    Location: {File "D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.srcs/sources_1/imports/new/mux1bit/mux_8X1_1bit.vhd" Line 17}
+
+invalid command name "get_drivers"
+    while executing
+"get_drivers /tb_mux_8x1_1bit/uut_2x1/y"
+    invoked from within
+"puts [get_drivers /tb_mux_8x1_1bit/uut_2x1/y]"
+    (file "drivers.tcl" line 4)
+xsim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 222.020 ; gain = 56.398

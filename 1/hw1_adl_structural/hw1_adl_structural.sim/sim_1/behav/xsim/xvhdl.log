@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/NIT/TERM 5/system digital/vhdl/1/hw1_adl_structural/hw1_adl_structural.srcs/sources_1/new/mux_2x1_1bit.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mux_2x1_1bit'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/NIT/TERM 5/system digital/vhdl/1/hw1_adl_structural/hw1_adl_structural.srcs/sources_1/new/tb_mux_2x1_1bit.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_mux_2x1_1bit'

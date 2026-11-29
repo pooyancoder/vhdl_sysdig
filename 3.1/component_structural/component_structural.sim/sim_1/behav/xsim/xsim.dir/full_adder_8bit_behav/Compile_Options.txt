@@ -1,0 +1,1 @@
+-wto "eb6b16d24d7f4516a66e8e94ca55ec2f" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "full_adder_8bit_behav" "xil_defaultlib.full_adder_8bit" -log "elaborate.log" 

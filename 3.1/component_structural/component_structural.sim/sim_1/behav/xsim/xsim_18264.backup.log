@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:16:50 2026
+# Process ID: 18264
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl}
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl
+# xsim {tb_mux_8x1_1bit_behav} -autoloadwcfg -tclbatch {test_sim.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source test_sim.tcl
+## run 200 ns
+## puts "DEBUG_OUTPUT: y_by_2x1 = [get_value y_by_2x1]"
+DEBUG_OUTPUT: y_by_2x1 = U
+## puts "DEBUG_OUTPUT: y_by_4x1 = [get_value y_by_4x1]"
+DEBUG_OUTPUT: y_by_4x1 = U
+## exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 11:16:56 2026...

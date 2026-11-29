@@ -1,0 +1,44 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Nov 24 11:17:23 2026
+# Process ID: 22008
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl}
+# Log file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim/xsim.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/3.1/component_structural/component_structural.sim/sim_1/behav/xsim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_mux_8x1_1bit_behav/xsim_script.tcl
+# xsim {tb_mux_8x1_1bit_behav} -autoloadwcfg -tclbatch {debug_uut.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source debug_uut.tcl
+## run 200 ns
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 234.660 ; gain = 0.000
+## puts "--- UUT_2X1 INPUTS ---"
+--- UUT_2X1 INPUTS ---
+## puts "uut_2x1.a0 = [get_value /tb_mux_8x1_1bit/uut_2x1/a0]"
+uut_2x1.a0 = 0
+## puts "uut_2x1.sel = [get_value /tb_mux_8x1_1bit/uut_2x1/sel]"
+uut_2x1.sel = 5
+## puts "--- UUT_2X1 INTERNAL SIGNALS ---"
+--- UUT_2X1 INTERNAL SIGNALS ---
+## puts "uut_2x1.y0 = [get_value /tb_mux_8x1_1bit/uut_2x1/y0]"
+uut_2x1.y0 = 1
+## puts "uut_2x1.y1 = [get_value /tb_mux_8x1_1bit/uut_2x1/y1]"
+uut_2x1.y1 = 1
+## puts "uut_2x1.y4 = [get_value /tb_mux_8x1_1bit/uut_2x1/y4]"
+uut_2x1.y4 = 1
+## puts "uut_2x1.y = [get_value /tb_mux_8x1_1bit/uut_2x1/y]"
+uut_2x1.y = U
+## puts "--- MUX_2X1_0 (FIRST CHILD) ---"
+--- MUX_2X1_0 (FIRST CHILD) ---
+## puts "mux_2x1_0.a0 = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_0/a0]"
+mux_2x1_0.a0 = 0
+## puts "mux_2x1_0.sel = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_0/sel]"
+mux_2x1_0.sel = 1
+## puts "mux_2x1_0.y = [get_value /tb_mux_8x1_1bit/uut_2x1/mux_2x1_0/y]"
+mux_2x1_0.y = 1
+## exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 11:17:33 2026...

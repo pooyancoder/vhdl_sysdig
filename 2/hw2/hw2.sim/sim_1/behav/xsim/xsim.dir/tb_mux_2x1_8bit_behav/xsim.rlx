@@ -1,0 +1,12 @@
+
+{ 
+    crc :  3778887325311630454  , 
+    ccp_crc :  0  , 
+    cmdline : " -wto ada57b56fc694b4894f348c749504882 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_mux_2x1_8bit_behav xil_defaultlib.tb_mux_2x1_8bit" , 
+    buildDate : "May 24 2019" , 
+    buildTime : "15:06:07" , 
+    linkCmd : "E:\\Xilinx\\Vivado\\2019.1\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/tb_mux_2x1_8bit_behav/xsimk.exe\"   \"xsim.dir/tb_mux_2x1_8bit_behav/obj/xsim_0.win64.obj\" \"xsim.dir/tb_mux_2x1_8bit_behav/obj/xsim_1.win64.obj\" -L\"E:\\Xilinx\\Vivado\\2019.1\\lib\\win64.o\" -lrdi_simulator_kernel   -lrdi_simbridge_kernel" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

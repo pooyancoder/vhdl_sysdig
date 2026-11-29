@@ -1,0 +1,23 @@
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: E:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe -wto 59daefb76bc24d708bd917638c0f5c42 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_full_adder_1bit_behav xil_defaultlib.tb_full_adder_1bit -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture dataflow of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_0]
+Compiling architecture dataflow of entity xil_defaultlib.half_adder [half_adder_default]
+Compiling architecture structural of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_1]
+Compiling architecture numeric_behavieral of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_2]
+Compiling architecture if_behavioral of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_3]
+Compiling architecture case_behavieral of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_4]
+Compiling architecture when_else of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_5]
+Compiling architecture with_select of entity xil_defaultlib.full_adder_1bit [full_adder_1bit_default_uniq_6]
+Compiling architecture sim of entity xil_defaultlib.tb_full_adder_1bit
+Built simulation snapshot tb_full_adder_1bit_behav

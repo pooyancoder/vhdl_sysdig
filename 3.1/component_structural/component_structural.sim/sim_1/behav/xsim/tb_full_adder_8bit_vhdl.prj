@@ -1,0 +1,8 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../component_structural.srcs/sources_1/imports/new/fulladder/full_adder_1bit.vhd" \
+"../../../../component_structural.srcs/sources_1/imports/new/fulladder/full_adder_8bit.vhd" \
+"../../../../component_structural.srcs/sources_1/new/tb_full_adder_8bit.vhd" \
+
+# Do not sort compile order
+nosort
