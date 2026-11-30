@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Nov 30 09:38:31 2026
+# Process ID: 12296
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit
+# Command line: vivado.exe -mode batch -source reset_top.tcl -notrace
+# Log file: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/vivado.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit\vivado.jou
+#-----------------------------------------------------------
+source reset_top.tcl -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 09:38:36 2026...

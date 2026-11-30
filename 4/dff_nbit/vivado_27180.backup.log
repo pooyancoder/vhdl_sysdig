@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Nov 30 09:36:36 2026
+# Process ID: 27180
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit
+# Command line: vivado.exe -mode batch -source check_missing.tcl -notrace
+# Log file: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/vivado.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit\vivado.jou
+#-----------------------------------------------------------
+source check_missing.tcl -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [Vivado 12-3442] The output from report_compile_order is primarily targeted for human readability and ease of use. The 'get_files' command, with the -compile_order and -used_in options, produces this same information in a format that is better suited for automated scripts.
+Missing instances for 'synthesis' with fileset 'sources_1':
+Index  Instance Path  File Path  Line
+-----  -------------  ---------  ----
+< empty >
+
+
+Missing instances for 'simulation' with fileset 'sim_1':
+Index  Instance Path  File Path  Line
+-----  -------------  ---------  ----
+< empty >
+
+
+
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 09:36:43 2026...

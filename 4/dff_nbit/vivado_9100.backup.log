@@ -1,0 +1,50 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Nov 30 09:37:35 2026
+# Process ID: 9100
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit
+# Command line: vivado.exe -mode batch -source inspect_file_props.tcl -notrace
+# Log file: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/vivado.log
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit\vivado.jou
+#-----------------------------------------------------------
+source inspect_file_props.tcl -notrace
+Scanning sources...
+Finished scanning sources
+FILE: D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/d_latch.vhd
+PROPERTIES OF d_latch.vhd:
+Property            Type     Read-only  Value
+CLASS               string   true       file
+CORE_CONTAINER      string   true       
+FILE_TYPE           enum     false      VHDL
+IS_AVAILABLE        bool     true       1
+IS_ENABLED          bool     false      1
+IS_GENERATED        bool     true       0
+IS_GLOBAL_INCLUDE   bool     false      0
+IS_NGC_WRAPPER      bool     true       0
+LIBRARY             string   false      xil_defaultlib
+NAME                string   true       D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/d_latch.vhd
+NEEDS_REFRESH       bool     true       0
+PATH_MODE           enum     false      RelativeFirst
+USED_IN             string*  false      synthesis simulation
+USED_IN_SIMULATION  bool     false      1
+USED_IN_SYNTHESIS   bool     false      1
+PROPERTIES OF clk_sr_latch.vhd:
+Property            Type     Read-only  Value
+CLASS               string   true       file
+CORE_CONTAINER      string   true       
+FILE_TYPE           enum     false      VHDL
+IS_AVAILABLE        bool     true       1
+IS_ENABLED          bool     false      1
+IS_GENERATED        bool     true       0
+IS_GLOBAL_INCLUDE   bool     false      0
+IS_NGC_WRAPPER      bool     true       0
+LIBRARY             string   false      xil_defaultlib
+NAME                string   true       D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/clk_sr_latch.vhd
+NEEDS_REFRESH       bool     true       0
+PATH_MODE           enum     false      RelativeFirst
+USED_IN             string*  false      synthesis simulation
+USED_IN_SIMULATION  bool     false      1
+USED_IN_SYNTHESIS   bool     false      1
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 09:37:41 2026...
