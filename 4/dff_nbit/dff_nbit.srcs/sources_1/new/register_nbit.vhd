@@ -73,7 +73,7 @@ begin
 
     gen_reg : for i in 0 to n-1 generate
 
-        ff : entity work.reset_dff(Asyncronous)
+        ff : entity work.reset_dff(Behavioral_Asyncronous)
             port map (
                 clk   => clk,
                 d     => d(i),
@@ -97,7 +97,7 @@ begin
 
     gen_reg : for i in 0 to n-1 generate
 
-        ff : entity work.reset_dff(Syncronous)
+        ff : entity work.reset_dff(Behavioral_Syncronous)
             port map (
                 clk   => clk,
                 d     => d(i),
@@ -113,25 +113,3 @@ begin
 end Structural_sync;
 
 
--- Structural with synchronous reset flip-flops.
--- Requires entity reset_dff with architecture Syncronous in the project.
-architecture Structural_sync of reg_nbit is
-    signal q_int : std_logic_vector(n-1 downto 0);
-begin
-
-    gen_reg : for i in 0 to n-1 generate
-
-        ff : entity work.reset_dff(Syncronous)
-            port map (
-                clk   => clk,
-                d     => d(i),
-                rst   => rst,
-                q     => q_int(i),
-                q_bar => open
-            );
-
-        q(i) <= q_int(i) when oe = '1' else 'Z';   -- tri-state buffer
-
-    end generate gen_reg;
-
-end Structural_sync;

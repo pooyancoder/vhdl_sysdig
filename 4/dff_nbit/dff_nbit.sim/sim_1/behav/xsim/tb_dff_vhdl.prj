@@ -1,0 +1,10 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../dff_nbit.srcs/sources_1/new/latchs/sr_latch.vhd" \
+"../../../../dff_nbit.srcs/sources_1/new/latchs/clk_sr_latch.vhd" \
+"../../../../dff_nbit.srcs/sources_1/new/latchs/d_latch.vhd" \
+"../../../../dff_nbit.srcs/sources_1/new/ff/dff.vhd" \
+"../../../../dff_nbit.srcs/sources_1/new/tb_dff.vhd" \
+
+# Do not sort compile order
+nosort

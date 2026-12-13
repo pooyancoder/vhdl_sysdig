@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_full_adder_nbit_behav/xsimk.exe -simmode gui -wdb tb_full_adder_nbit_behav.wdb -simrunnum 0 -socket 60609
+Design successfully loaded
+Design Loading Memory Usage: 8252 KB (Peak: 8252 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 8852 KB (Peak: 8852 KB)
+Simulation CPU Usage: 15 ms

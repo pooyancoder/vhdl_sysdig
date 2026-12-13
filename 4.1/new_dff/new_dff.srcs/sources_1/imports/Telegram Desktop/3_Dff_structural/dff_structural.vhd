@@ -1,0 +1,105 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity dff is
+    Port ( clk : in STD_LOGIC;
+           d : in STD_LOGIC;
+           q : out STD_LOGIC;
+           q_bar : out STD_LOGIC);
+end dff;
+
+architecture Structural_posedge_nand_dlatch of dff is
+
+    signal int_q, n_clk : std_logic;
+
+begin
+
+    n_clk <= not clk;
+
+    dl1 : entity work.d_latch(structural_by_nand_srlatch)
+                 port map (d     => d,
+                           clk   => n_clk,
+                           q     => int_q,
+                           q_bar => open
+                           );
+
+    dl2 : entity work.d_latch(structural_by_nand_srlatch)
+                 port map (d     => int_q,
+                           clk   => clk,
+                           q     => q,
+                           q_bar => q_bar
+                           );
+
+end Structural_posedge_nand_dlatch;
+
+architecture Structural_negedge_nand_dlatch of dff is
+
+    signal int_q, n_clk : std_logic;
+
+begin
+
+    n_clk <= not clk;
+
+    dl1 : entity work.d_latch(structural_by_nand_srlatch)
+                 port map (d     => d,
+                           clk   => clk,
+                           q     => int_q,
+                           q_bar => open
+                           );
+
+    dl2 : entity work.d_latch(structural_by_nand_srlatch)
+                 port map (d     => int_q,
+                           clk   => n_clk,
+                           q     => q,
+                           q_bar => q_bar
+                           );
+
+end Structural_negedge_nand_dlatch;
+
+architecture Structural_posedge_and_dlatch of dff is
+
+    signal int_q, n_clk : std_logic;
+
+begin
+
+    n_clk <= not clk;
+
+    dl1 : entity work.d_latch(structural_by_and_srlatch)
+                 port map (d     => d,
+                           clk   => n_clk,
+                           q     => int_q,
+                           q_bar => open
+                           );
+
+    dl2 : entity work.d_latch(structural_by_and_srlatch)
+                 port map (d     => int_q,
+                           clk   => clk,
+                           q     => q,
+                           q_bar => q_bar
+                           );
+
+end Structural_posedge_and_dlatch;
+
+architecture Structural_negedge_and_dlatch of dff is
+
+    signal int_q, n_clk : std_logic;
+
+begin
+
+    n_clk <= not clk;
+
+    dl1 : entity work.d_latch(structural_by_and_srlatch)
+                 port map (d     => d,
+                           clk   => clk,
+                           q     => int_q,
+                           q_bar => open
+                           );
+
+    dl2 : entity work.d_latch(structural_by_and_srlatch)
+                 port map (d     => int_q,
+                           clk   => n_clk,
+                           q     => q,
+                           q_bar => q_bar
+                           );
+
+end Structural_negedge_and_dlatch;

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Dec  8 12:12:17 2026
+# Process ID: 21448
+# Current directory: D:/NIT/TERM 5/system digital/vhdl/4.1/new_dff/new_dff.runs/synth_1
+# Command line: vivado.exe -log tb_dff_structural.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source tb_dff_structural.tcl
+# Log file: D:/NIT/TERM 5/system digital/vhdl/4.1/new_dff/new_dff.runs/synth_1/tb_dff_structural.vds
+# Journal file: D:/NIT/TERM 5/system digital/vhdl/4.1/new_dff/new_dff.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source tb_dff_structural.tcl -notrace
