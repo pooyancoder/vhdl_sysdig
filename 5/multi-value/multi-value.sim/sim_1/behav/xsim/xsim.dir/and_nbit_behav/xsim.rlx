@@ -1,0 +1,12 @@
+
+{ 
+    crc :  363819358849683018  , 
+    ccp_crc :  0  , 
+    cmdline : " -wto bbc32aea243d4a299d3d0795795719c1 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot and_nbit_behav xil_defaultlib.and_nbit" , 
+    buildDate : "May 24 2019" , 
+    buildTime : "15:06:07" , 
+    linkCmd : "E:\\Xilinx\\Vivado\\2019.1\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/and_nbit_behav/xsimk.exe\"   \"xsim.dir/and_nbit_behav/obj/xsim_0.win64.obj\" \"xsim.dir/and_nbit_behav/obj/xsim_1.win64.obj\" -L\"E:\\Xilinx\\Vivado\\2019.1\\lib\\win64.o\" -lrdi_simulator_kernel   -lrdi_simbridge_kernel" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

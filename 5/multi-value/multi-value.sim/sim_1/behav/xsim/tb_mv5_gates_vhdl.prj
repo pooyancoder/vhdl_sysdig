@@ -1,0 +1,14 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_pkg.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_and.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_not.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_or.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_nand.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_nor.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_xor.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part2_mv5/mv5_gates_top.vhd" \
+"../../../../multi-value.srcs/sim_1/new/tb_mv5_gates.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../multi-value.srcs/sources_1/new/part1_and_nbit/and_1bit.vhd" \
+"../../../../multi-value.srcs/sources_1/new/part1_and_nbit/and_nbit.vhd" \
+
+# Do not sort compile order
+nosort

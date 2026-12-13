@@ -2,18 +2,13 @@
 2019.1
 May 24 2019
 15:06:07
+D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sim_1/new/tb_dff.vhd,1796717625,vhdl,,,,tb_dff,,,,,,,,
 D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/imports/fulladder/full_adder_1bit.vhd,1794903864,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/adder/adder_nbit.vhd,,,full_adder_1bit,,,,,,,,
 D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/imports/mux1bit/mux_2x1_1bit.vhd,1794903597,vhdl,,,,mux_2x1_1bit,,,,,,,,
 D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/imports/mux1bit/mux_8X1_1bit.vhd,1795974716,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/mux/mux_8x1_nbit.vhd,,,mux_8x1_1bit,,,,,,,,
 D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/adder/adder_nbit.vhd,1795979974,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_fulladder_nbit.vhd,,,full_adder_nbit,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/ff/dff.vhd,1796015788,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_dff.vhd,,,dff,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/clk_sr_latch.vhd,1795987380,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/d_latch.vhd,,,clk_sr_latch,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/d_latch.vhd,1796016066,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/ff/dff.vhd,,,d_latch,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/sr_latch.vhd,1795987616,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latchs/clk_sr_latch.vhd,,,sr_latch,,,,,,,,
+D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/ff/dff.vhd,1796015788,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sim_1/new/tb_dff.vhd,,,dff,,,,,,,,
+D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latch/clk_sr_latch.vhd,1797172387,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latch/d_latch.vhd,,,clk_sr_latch,,,,,,,,
+D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latch/d_latch.vhd,1796016066,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/ff/dff.vhd,,,d_latch,,,,,,,,
+D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latch/sr_latch.vhd,1797172387,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/latch/clk_sr_latch.vhd,,,sr_latch,,,,,,,,
 D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/mux/mux_8x1_nbit.vhd,1795980146,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_mux_8x1_nbit.vhd,,,mux_8x1_nbit,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/register_nbit.vhd,1796712726,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_register.vhd,,,reg_nbit,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/reset_dff.vhd,1796018871,vhdl,D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/register_nbit.vhd,,,reset_dff,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_dff.vhd,1796717625,vhdl,,,,tb_dff,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_fulladder_nbit.vhd,1796024594,vhdl,,,,tb_full_adder_nbit,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_mux_8x1_nbit.vhd,1796024760,vhdl,,,,tb_mux_8x1_nbit,,,,,,,,
-D:/NIT/TERM 5/system digital/vhdl/4/dff_nbit/dff_nbit.srcs/sources_1/new/tb_register.vhd,1796025064,vhdl,,,,tb_reg_nbit,,,,,,,,

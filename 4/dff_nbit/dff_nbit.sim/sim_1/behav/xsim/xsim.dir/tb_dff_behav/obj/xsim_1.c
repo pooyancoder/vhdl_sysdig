@@ -44,47 +44,22 @@
 #endif
 typedef void (*funcp)(char *, char *);
 extern int main(int, char**);
-extern void execute_147(char*, char *);
-extern void execute_148(char*, char *);
+extern void execute_24(char*, char *);
+extern void execute_25(char*, char *);
+extern void execute_9(char*, char *);
+extern void execute_11(char*, char *);
+extern void execute_13(char*, char *);
 extern void execute_14(char*, char *);
 extern void execute_16(char*, char *);
-extern void execute_18(char*, char *);
-extern void execute_19(char*, char *);
-extern void execute_21(char*, char *);
-extern void execute_22(char*, char *);
-extern void execute_23(char*, char *);
-extern void execute_24(char*, char *);
-extern void execute_46(char*, char *);
-extern void execute_48(char*, char *);
-extern void execute_50(char*, char *);
-extern void execute_51(char*, char *);
-extern void execute_53(char*, char *);
-extern void execute_54(char*, char *);
-extern void execute_55(char*, char *);
-extern void execute_56(char*, char *);
-extern void execute_78(char*, char *);
-extern void execute_80(char*, char *);
-extern void execute_82(char*, char *);
-extern void execute_83(char*, char *);
-extern void execute_85(char*, char *);
-extern void execute_86(char*, char *);
-extern void execute_87(char*, char *);
-extern void execute_88(char*, char *);
-extern void execute_110(char*, char *);
-extern void execute_142(char*, char *);
-extern void execute_143(char*, char *);
-extern void execute_145(char*, char *);
-extern void execute_146(char*, char *);
-extern void transaction_0(char*, char*, unsigned, unsigned, unsigned);
 extern void vhdl_transfunc_eventcallback(char*, char*, unsigned, unsigned, unsigned, char *);
-funcp funcTab[33] = {(funcp)execute_147, (funcp)execute_148, (funcp)execute_14, (funcp)execute_16, (funcp)execute_18, (funcp)execute_19, (funcp)execute_21, (funcp)execute_22, (funcp)execute_23, (funcp)execute_24, (funcp)execute_46, (funcp)execute_48, (funcp)execute_50, (funcp)execute_51, (funcp)execute_53, (funcp)execute_54, (funcp)execute_55, (funcp)execute_56, (funcp)execute_78, (funcp)execute_80, (funcp)execute_82, (funcp)execute_83, (funcp)execute_85, (funcp)execute_86, (funcp)execute_87, (funcp)execute_88, (funcp)execute_110, (funcp)execute_142, (funcp)execute_143, (funcp)execute_145, (funcp)execute_146, (funcp)transaction_0, (funcp)vhdl_transfunc_eventcallback};
-const int NumRelocateId= 33;
+funcp funcTab[8] = {(funcp)execute_24, (funcp)execute_25, (funcp)execute_9, (funcp)execute_11, (funcp)execute_13, (funcp)execute_14, (funcp)execute_16, (funcp)vhdl_transfunc_eventcallback};
+const int NumRelocateId= 8;
 
 void relocate(char *dp)
 {
-	iki_relocate(dp, "xsim.dir/tb_dff_behav/xsim.reloc",  (void **)funcTab, 33);
-	iki_vhdl_file_variable_register(dp + 19016);
-	iki_vhdl_file_variable_register(dp + 19072);
+	iki_relocate(dp, "xsim.dir/tb_dff_behav/xsim.reloc",  (void **)funcTab, 8);
+	iki_vhdl_file_variable_register(dp + 6152);
+	iki_vhdl_file_variable_register(dp + 6208);
 
 
 	/*Populate the transaction function pointer field in the whole net structure */

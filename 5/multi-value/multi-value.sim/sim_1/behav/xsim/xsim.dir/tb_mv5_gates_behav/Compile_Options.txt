@@ -1,0 +1,1 @@
+-wto "bbc32aea243d4a299d3d0795795719c1" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_mv5_gates_behav" "xil_defaultlib.tb_mv5_gates" -log "elaborate.log" 

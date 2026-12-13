@@ -1,0 +1,1 @@
+-wto "bbc32aea243d4a299d3d0795795719c1" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "and_nbit_behav" "xil_defaultlib.and_nbit" -log "elaborate.log" 
